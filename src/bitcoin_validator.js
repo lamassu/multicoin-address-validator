@@ -82,6 +82,7 @@ function isValidP2PKHandP2SHAddress(address, currency, opts) {
 }
 
 module.exports = {
+    isValidP2PKHandP2SHAddress,
     isValidAddress: function (address, currency, opts = {}) {
         return isValidP2PKHandP2SHAddress(address, currency, opts) || segwit.isValidAddress(address, currency, opts);
     }
