@@ -1,5 +1,5 @@
 {
-    "name": "multicoin-address-validator",
+    "name": "@lamassu/multicoin-address-validator",
     "description": "Multicoin address validator for Bitcoin and other Altcoins.",
     "keywords": [
         "0x",
@@ -329,13 +329,13 @@
         "ZenCash",
         "zen"
     ],
-    "version": "0.5.26",
-    "author": "Chris <chris.tsim@gmail.com>",
-    "homepage": "https://github.com/christsim/multicoin-address-validator",
+    "version": "0.6.0",
+    "author": "Rafael <rafael@lamassu.is>",
+    "homepage": "https://github.com/lamassu/multicoin-address-validator",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/christsim/multicoin-address-validator.git"
+        "url": "https://github.com/lamassu/multicoin-address-validator.git"
     },
     "main": "src/wallet_address_validator",
     "engines": {
@@ -351,7 +351,9 @@
         "start": "npm run bundle && npm run minify && npm test"
     },
     "dependencies": {
-        "base-x": "^4.0.0",
+        "base-x": "^5.0.1",
+        "bech32": "^2.0.0",
+        "blakejs": "^1.2.1",
         "browserify-bignum": "^1.3.0-2",
         "buffer": "^6.0.3",
         "bundle": "^2.1.0",

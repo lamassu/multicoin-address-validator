@@ -19,6 +19,7 @@ var BIP173Validator = require('./bip173_validator')
 var Base58Validator = require('./base58_validator')
 var AptosValidator = require('./aptos_validator')
 var HbarValidator = require('./hbar_validator')
+var ZECValidator = require('./zec_validator')
 
 // defines P2PKH and P2SH address types for standard (prod) and testnet networks
 var CURRENCIES = [{
@@ -145,8 +146,9 @@ var CURRENCIES = [{
         name: 'ZCash',
         symbol: 'zec',
         expectedLength: 26,
+        bech32Hrp: { prod: ['zs', 'u'], testnet: ['ztestsapling', 'utest'] },
         addressTypes: { prod: ['1cb8', '1cbd'], testnet: ['1d25', '1cba'] },
-        validator: BTCValidator
+        validator: ZECValidator
     }, {
         name: 'ZClassic',
         symbol: 'zcl',

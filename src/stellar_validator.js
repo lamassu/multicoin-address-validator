@@ -1,4 +1,4 @@
-var baseX = require('base-x');
+var { default: baseX } = require('base-x');
 var crc = require('crc');
 var cryptoUtils = require('./crypto/utils');
 
